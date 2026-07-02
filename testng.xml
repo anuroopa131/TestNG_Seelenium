@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="NeweggSuite" preserve-order="true">
+    <test name="NeweggFlow" preserve-order="true">
+        <classes>
+            <class name="testCasesClass.TC001_Login"/>
+            <class name="testCasesClass.TC003_AccountSettings"/>
+            <class name="testCasesClass.TC004_ChangeDisplayName"/>
+            <class name="testCasesClass.TC002_AddToCart"/>
+        </classes>
+    </test>
+</suite>

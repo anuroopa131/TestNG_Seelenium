@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Default test(failed)">
+    <classes>
+      <class name="testCasesClass.TC001_Login">
+        <methods>
+          <include name="enterEmailAndContinue"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- testCasesClass.TC001_Login -->
+      <class name="testCasesClass.TC003_AccountSettings">
+        <methods>
+          <include name="changePhoneNumber_Invalid"/>
+          <include name="changePhoneNumber_Valid"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- testCasesClass.TC003_AccountSettings -->
+    </classes>
+  </test> <!-- Default test(failed) -->
+</suite> <!-- Failed suite [Default suite] -->

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-07-02T15:49:00 IST" name="NeweggSuite" finished-at="2026-07-02T15:50:23 IST" duration-ms="82917">
+    <groups>
+    </groups>
+    <test started-at="2026-07-02T15:49:00 IST" name="NeweggFlow" finished-at="2026-07-02T15:50:23 IST" duration-ms="82917">
+      <class name="testCasesClass.TC003_AccountSettings">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testCasesClass.TC003_AccountSettings@292b08d6]" started-at="2026-07-02T15:49:29 IST" name="setUp" finished-at="2026-07-02T15:49:29 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="changePhoneNumber_Invalid()[pri:0, instance:testCasesClass.TC003_AccountSettings@292b08d6]" started-at="2026-07-02T15:49:29 IST" name="changePhoneNumber_Invalid" finished-at="2026-07-02T15:49:39 IST" depends-on-methods="testCasesClass.TC001_Login.enterEmailAndContinue" duration-ms="10088" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- changePhoneNumber_Invalid -->
+        <test-method signature="changePhoneNumber_Valid()[pri:0, instance:testCasesClass.TC003_AccountSettings@292b08d6]" started-at="2026-07-02T15:49:39 IST" name="changePhoneNumber_Valid" finished-at="2026-07-02T15:49:40 IST" depends-on-methods="testCasesClass.TC003_AccountSettings.changePhoneNumber_Invalid" duration-ms="707" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- changePhoneNumber_Valid -->
+      </class> <!-- testCasesClass.TC003_AccountSettings -->
+      <class name="testCasesClass.TC004_ChangeDisplayName">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testCasesClass.TC004_ChangeDisplayName@22555ebf]" started-at="2026-07-02T15:49:40 IST" name="setUp" finished-at="2026-07-02T15:49:40 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="changeDisplayName()[pri:0, instance:testCasesClass.TC004_ChangeDisplayName@22555ebf]" started-at="2026-07-02T15:49:40 IST" name="changeDisplayName" finished-at="2026-07-02T15:49:51 IST" depends-on-methods="testCasesClass.TC001_Login.enterEmailAndContinue" duration-ms="11535" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- changeDisplayName -->
+      </class> <!-- testCasesClass.TC004_ChangeDisplayName -->
+      <class name="testCasesClass.TC002_AddToCart">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testCasesClass.TC002_AddToCart@36ebc363]" started-at="2026-07-02T15:49:51 IST" name="setUp" finished-at="2026-07-02T15:49:51 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="searchAndAddToCart()[pri:0, instance:testCasesClass.TC002_AddToCart@36ebc363]" started-at="2026-07-02T15:49:51 IST" name="searchAndAddToCart" finished-at="2026-07-02T15:50:23 IST" depends-on-methods="testCasesClass.TC001_Login.enterEmailAndContinue" duration-ms="31961" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchAndAddToCart -->
+      </class> <!-- testCasesClass.TC002_AddToCart -->
+      <class name="testCasesClass.TC001_Login">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testCasesClass.TC001_Login@7c7a06ec]" started-at="2026-07-02T15:49:00 IST" name="setUp" finished-at="2026-07-02T15:49:14 IST" duration-ms="13915" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="enterEmailAndContinue()[pri:0, instance:testCasesClass.TC001_Login@7c7a06ec]" started-at="2026-07-02T15:49:14 IST" name="enterEmailAndContinue" finished-at="2026-07-02T15:49:29 IST" duration-ms="14606" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- enterEmailAndContinue -->
+      </class> <!-- testCasesClass.TC001_Login -->
+    </test> <!-- NeweggFlow -->
+  </suite> <!-- NeweggSuite -->
+</testng-results>

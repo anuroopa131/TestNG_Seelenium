@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Failed suite [NeweggSuite]]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="NeweggFlow(failed)(failed)">
+    <classes>
+      <class name="testCasesClass.TC004_ChangeDisplayName">
+        <methods>
+          <include name="changeDisplayName"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- testCasesClass.TC004_ChangeDisplayName -->
+      <class name="testCasesClass.TC002_AddToCart">
+        <methods>
+          <include name="setUp"/>
+          <include name="searchAndAddToCart"/>
+        </methods>
+      </class> <!-- testCasesClass.TC002_AddToCart -->
+      <class name="testCasesClass.TC003_AccountSettings">
+        <methods>
+          <include name="addValidPhoneNumber"/>
+          <include name="addInvalidPhoneNumber"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- testCasesClass.TC003_AccountSettings -->
+    </classes>
+  </test> <!-- NeweggFlow(failed)(failed) -->
+</suite> <!-- Failed suite [Failed suite [NeweggSuite]] -->
